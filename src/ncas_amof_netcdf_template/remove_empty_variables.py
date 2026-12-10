@@ -168,4 +168,4 @@ def main(
     in_ncfile.close()
 
     if overwrite:
-        os.rename(outfile, infile)
+        os.replace(outfile, infile)
